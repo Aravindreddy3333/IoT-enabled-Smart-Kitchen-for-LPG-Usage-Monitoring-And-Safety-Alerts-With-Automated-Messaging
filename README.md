@@ -1,0 +1,2 @@
+# IoT-enabled-Smart-Kitchen-for-LPG-Usage-Monitoring-And-Safety-Alerts-With-Automated-Messaging
+ The system uses sensors to continuously monitor the level of LPG in the cylinder and detect leakage, ensuring both efficient gas usage and household safety. When the gas level becomes critically low or a leakage is detected, the system automatically sends instant notifications to the user’s mobile phone via SMS or app alerts. 
